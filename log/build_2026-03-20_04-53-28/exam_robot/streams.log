@@ -1,0 +1,45 @@
+[1.272s] Invoking command in '/home/student/ros2_ws/build/exam_robot': PYTHONPATH=/home/student/ros2_ws/build/exam_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/student/ros2_ws/build/exam_robot/build
+[1.663s] running develop
+[1.940s] Removing /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam-robot.egg-link (link to .)
+[1.975s] Invoked command in '/home/student/ros2_ws/build/exam_robot' returned '0': PYTHONPATH=/home/student/ros2_ws/build/exam_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/student/ros2_ws/build/exam_robot/build
+[1.976s] Invoking command in '/home/student/ros2_ws/src/exam_robot': PYTHONPATH=/home/student/ros2_ws/build/exam_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/exam_robot build --build-base /home/student/ros2_ws/build/exam_robot/build install --record /home/student/ros2_ws/build/exam_robot/install.log --single-version-externally-managed install_data --force
+[2.298s] running egg_info
+[2.323s] writing ../../build/exam_robot/exam_robot.egg-info/PKG-INFO
+[2.323s] writing dependency_links to ../../build/exam_robot/exam_robot.egg-info/dependency_links.txt
+[2.323s] writing entry points to ../../build/exam_robot/exam_robot.egg-info/entry_points.txt
+[2.323s] writing requirements to ../../build/exam_robot/exam_robot.egg-info/requires.txt
+[2.324s] writing top-level names to ../../build/exam_robot/exam_robot.egg-info/top_level.txt
+[2.479s] reading manifest file '../../build/exam_robot/exam_robot.egg-info/SOURCES.txt'
+[2.480s] writing manifest file '../../build/exam_robot/exam_robot.egg-info/SOURCES.txt'
+[2.480s] running build
+[2.481s] running build_py
+[2.481s] copying exam_robot/battery_node.py -> /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[2.481s] copying exam_robot/status_display.py -> /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[2.482s] copying exam_robot/distance_sensor.py -> /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[2.482s] copying exam_robot/robot_controller.py -> /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[2.483s] running install
+[2.489s] running install_lib
+[2.513s] creating /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[2.514s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/battery_node.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[2.514s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/__init__.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[2.514s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/status_display.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[2.515s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/distance_sensor.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[2.515s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/robot_controller.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[2.515s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/battery_node.py to battery_node.cpython-312.pyc
+[2.516s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/__init__.py to __init__.cpython-312.pyc
+[2.517s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/status_display.py to status_display.cpython-312.pyc
+[2.518s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/distance_sensor.py to distance_sensor.cpython-312.pyc
+[2.518s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/robot_controller.py to robot_controller.cpython-312.pyc
+[2.519s] running install_data
+[2.519s] copying resource/exam_robot -> /home/student/ros2_ws/install/exam_robot/share/ament_index/resource_index/packages
+[2.519s] copying package.xml -> /home/student/ros2_ws/install/exam_robot/share/exam_robot
+[2.520s] copying launch/robot_system.launch.py -> /home/student/ros2_ws/install/exam_robot/share/exam_robot/launch
+[2.521s] running install_egg_info
+[2.548s] Copying ../../build/exam_robot/exam_robot.egg-info to /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot-0.0.0-py3.12.egg-info
+[2.551s] running install_scripts
+[2.616s] Installing battery_node script to /home/student/ros2_ws/install/exam_robot/lib/exam_robot
+[2.616s] Installing distance_sensor script to /home/student/ros2_ws/install/exam_robot/lib/exam_robot
+[2.616s] Installing robot_controller script to /home/student/ros2_ws/install/exam_robot/lib/exam_robot
+[2.616s] Installing status_display script to /home/student/ros2_ws/install/exam_robot/lib/exam_robot
+[2.616s] writing list of installed files to '/home/student/ros2_ws/build/exam_robot/install.log'
+[2.642s] Invoked command in '/home/student/ros2_ws/src/exam_robot' returned '0': PYTHONPATH=/home/student/ros2_ws/build/exam_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/exam_robot build --build-base /home/student/ros2_ws/build/exam_robot/build install --record /home/student/ros2_ws/build/exam_robot/install.log --single-version-externally-managed install_data --force

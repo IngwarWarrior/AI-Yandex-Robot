@@ -1,0 +1,54 @@
+[1.377s] Invoking command in '/home/student/ros2_ws/src/exam_robot': PYTHONPATH=/home/student/ros2_ws/build/exam_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/exam_robot build --build-base /home/student/ros2_ws/build/exam_robot/build install --record /home/student/ros2_ws/build/exam_robot/install.log --single-version-externally-managed install_data
+[1.672s] running egg_info
+[1.672s] creating ../../build/exam_robot/exam_robot.egg-info
+[1.693s] writing ../../build/exam_robot/exam_robot.egg-info/PKG-INFO
+[1.694s] writing dependency_links to ../../build/exam_robot/exam_robot.egg-info/dependency_links.txt
+[1.694s] writing entry points to ../../build/exam_robot/exam_robot.egg-info/entry_points.txt
+[1.694s] writing requirements to ../../build/exam_robot/exam_robot.egg-info/requires.txt
+[1.694s] writing top-level names to ../../build/exam_robot/exam_robot.egg-info/top_level.txt
+[1.803s] writing manifest file '../../build/exam_robot/exam_robot.egg-info/SOURCES.txt'
+[1.854s] reading manifest file '../../build/exam_robot/exam_robot.egg-info/SOURCES.txt'
+[1.855s] writing manifest file '../../build/exam_robot/exam_robot.egg-info/SOURCES.txt'
+[1.855s] running build
+[1.856s] running build_py
+[1.856s] creating /home/student/ros2_ws/build/exam_robot/build
+[1.856s] creating /home/student/ros2_ws/build/exam_robot/build/lib
+[1.856s] creating /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[1.857s] copying exam_robot/battery_node.py -> /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[1.857s] copying exam_robot/__init__.py -> /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[1.857s] copying exam_robot/status_display.py -> /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[1.857s] copying exam_robot/distance_sensor.py -> /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[1.858s] copying exam_robot/robot_controller.py -> /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot
+[1.858s] running install
+[1.864s] running install_lib
+[1.887s] creating /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[1.887s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/battery_node.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[1.888s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/__init__.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[1.888s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/status_display.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[1.888s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/distance_sensor.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[1.888s] copying /home/student/ros2_ws/build/exam_robot/build/lib/exam_robot/robot_controller.py -> /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot
+[1.889s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/battery_node.py to battery_node.cpython-312.pyc
+[1.890s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/__init__.py to __init__.cpython-312.pyc
+[1.890s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/status_display.py to status_display.cpython-312.pyc
+[1.891s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/distance_sensor.py to distance_sensor.cpython-312.pyc
+[1.892s] byte-compiling /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/robot_controller.py to robot_controller.cpython-312.pyc
+[1.892s]   File "/home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/robot_controller.py", line 35
+[1.893s]     elif self.st = 'WARNING: Low battery':
+[1.893s]          ^^^^^^^
+[1.893s] SyntaxError: cannot assign to attribute here. Maybe you meant '==' instead of '='?
+[1.893s] 
+[1.893s] running install_data
+[1.893s] creating /home/student/ros2_ws/install/exam_robot/share/ament_index
+[1.893s] creating /home/student/ros2_ws/install/exam_robot/share/ament_index/resource_index
+[1.894s] creating /home/student/ros2_ws/install/exam_robot/share/ament_index/resource_index/packages
+[1.894s] copying resource/exam_robot -> /home/student/ros2_ws/install/exam_robot/share/ament_index/resource_index/packages
+[1.894s] copying package.xml -> /home/student/ros2_ws/install/exam_robot/share/exam_robot
+[1.894s] running install_egg_info
+[1.917s] Copying ../../build/exam_robot/exam_robot.egg-info to /home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot-0.0.0-py3.12.egg-info
+[1.919s] running install_scripts
+[1.986s] Installing battery_node script to /home/student/ros2_ws/install/exam_robot/lib/exam_robot
+[1.987s] Installing distance_sensor script to /home/student/ros2_ws/install/exam_robot/lib/exam_robot
+[1.987s] Installing robot_controller script to /home/student/ros2_ws/install/exam_robot/lib/exam_robot
+[1.987s] Installing status_display script to /home/student/ros2_ws/install/exam_robot/lib/exam_robot
+[1.987s] writing list of installed files to '/home/student/ros2_ws/build/exam_robot/install.log'
+[2.010s] Invoked command in '/home/student/ros2_ws/src/exam_robot' returned '0': PYTHONPATH=/home/student/ros2_ws/build/exam_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/exam_robot build --build-base /home/student/ros2_ws/build/exam_robot/build install --record /home/student/ros2_ws/build/exam_robot/install.log --single-version-externally-managed install_data

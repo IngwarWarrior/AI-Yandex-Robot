@@ -1,0 +1,31 @@
+[1.311s] Invoking command in '/home/student/ros2_ws/build/my_robot_controller': PYTHONPATH=/home/student/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/student/ros2_ws/build/my_robot_controller/build --no-deps symlink_data
+[1.680s] running develop
+[1.933s] running egg_info
+[1.954s] writing my_robot_controller.egg-info/PKG-INFO
+[1.954s] writing dependency_links to my_robot_controller.egg-info/dependency_links.txt
+[1.955s] writing entry points to my_robot_controller.egg-info/entry_points.txt
+[1.955s] writing requirements to my_robot_controller.egg-info/requires.txt
+[1.955s] writing top-level names to my_robot_controller.egg-info/top_level.txt
+[2.003s] reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[2.005s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[2.028s] running build_ext
+[2.032s] Creating /home/student/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages/my-robot-controller.egg-link (link to .)
+[2.033s] Installing battery_node script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.033s] Installing car script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.034s] Installing encoder_simulator script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.034s] Installing imu_reader script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.035s] Installing imu_simulator script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.035s] Installing lidar_simulator script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.035s] Installing motor_simulator script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.035s] Installing my_first_node script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.035s] Installing my_second_node script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.036s] Installing robot_news_station script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.036s] Installing system_monitor script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.036s] Installing temperature_sensor script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.036s] Installing traffic_light script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.036s] Installing wheel_odometry script to /home/student/ros2_ws/install/my_robot_controller/lib/my_robot_controller
+[2.037s] 
+[2.037s] Installed /home/student/ros2_ws/build/my_robot_controller
+[2.037s] running symlink_data
+[2.037s] creating /home/student/ros2_ws/install/my_robot_controller/share/my_robot_controller/launch
+[2.068s] Invoked command in '/home/student/ros2_ws/build/my_robot_controller' returned '0': PYTHONPATH=/home/student/ros2_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/student/ros2_ws/build/my_robot_controller/build --no-deps symlink_data

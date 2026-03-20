@@ -1,0 +1,5 @@
+  File "/home/student/ros2_ws/install/exam_robot/lib/python3.12/site-packages/exam_robot/robot_controller.py", line 35
+    elif self.st = 'WARNING: Low battery':
+         ^^^^^^^
+SyntaxError: cannot assign to attribute here. Maybe you meant '==' instead of '='?
+
